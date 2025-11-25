@@ -1,0 +1,54 @@
+{
+  "name": "mkv-player-web",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "ebml": "2.2.4",
+    "filereader-stream": "^2.0.0",
+    "libass-wasm": "https://github.com/Dador/JavascriptSubtitlesOctopus#4.0.0",
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2",
+    "react-dropzone": "^4.3.0",
+    "react-scripts": "^4.0.3",
+    "video.js": "^7.15.4"
+  },
+  "scripts": {
+    "start": "cross-env NODE_OPTIONS=--openssl-legacy-provider react-app-rewired start",
+    "build": "cross-env NODE_OPTIONS=--openssl-legacy-provider react-app-rewired build",
+    "test": "cross-env NODE_OPTIONS=--openssl-legacy-provider react-app-rewired test --env=jsdom"
+  },
+  "devDependencies": {
+    "copy-webpack-plugin": "^6.4.1",
+    "cross-env": "^10.1.0",
+    "husky": "^4.3.8",
+    "lint-staged": "^11.1.2",
+    "prettier": "1.13.7",
+    "react-app-rewired": "^2.1.8"
+  },
+  "husky": {
+    "hooks": {
+      "pre-commit": "lint-staged"
+    }
+  },
+  "lint-staged": {
+    "*.{js,json,css,md}": [
+      "prettier --write",
+      "git add"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "keywords": [],
+  "description": "",
+  "packageManager": "yarn@4.12.0+sha512.f45ab632439a67f8bc759bf32ead036a1f413287b9042726b7cc4818b7b49e14e9423ba49b18f9e06ea4941c1ad062385b1d8760a8d5091a1a31e5f6219afca8"
+}
